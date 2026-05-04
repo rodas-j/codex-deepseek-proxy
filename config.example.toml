@@ -1,0 +1,29 @@
+# Example Codex CLI configuration for DeepSeek V4 Pro
+# Copy the relevant sections into your ~/.codex/config.toml
+
+[model_providers.deepseek]
+name = "DeepSeek via local Responses proxy"
+base_url = "http://127.0.0.1:11435/v1"
+wire_api = "responses"
+requires_openai_auth = false
+stream_idle_timeout_ms = 300000
+
+[profiles.deepseek-v4-pro]
+model_provider = "deepseek"
+model = "deepseek-v4-pro"
+model_context_window = 1000000
+model_max_output_tokens = 32768
+
+[profiles.deepseek-v4-pro.features]
+tool_search = false
+tool_search_always_defer_mcp_tools = false
+
+[profiles.deepseek-v4-flash]
+model_provider = "deepseek"
+model = "deepseek-v4-flash"
+model_context_window = 1000000
+model_max_output_tokens = 32768
+
+[profiles.deepseek-v4-flash.features]
+tool_search = false
+tool_search_always_defer_mcp_tools = false
