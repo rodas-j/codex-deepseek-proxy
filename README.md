@@ -30,7 +30,7 @@ security add-generic-password -a "$USER" -s codex-deepseek-api-key -w "sk-your-k
 ### 2. Install the proxy
 
 ```bash
-git clone https://github.com/rodas-j/codex-deepseek-proxy.git
+git clone https://github.com/rodas-j/codex-deepseek-proxy.git  # or your fork
 cd codex-deepseek-proxy
 ```
 
